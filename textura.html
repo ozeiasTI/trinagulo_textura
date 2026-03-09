@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Triangulo Textural</title>
+    <link rel="stylesheet" href="textura.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Triangulo Textural</h1>
+
+        <form id="formTriangulo" class="formulario">
+            <label for="argila">Argila</label>
+            <input type="number" min="0" max="99" id="argila" value="0" required>
+
+            <label for="silte">Silte</label>
+            <input type="number" min="0" max="99" id="silte" value="0" required>
+
+            <label for="areia">Areia</label>
+            <input type="number" min="0" max="99" id="areia" value="0" required>
+
+            <button type="submit">Calcular</button>
+            <p id="mensagem">Informe os valores e clique em calcular.</p>
+        </form>
+
+        <img
+            id="imagemResultado"
+            class="responsive"
+            src="img/triangulos/triangulo_textural_quoos.com.br.png"
+            alt="Triangulo textural"
+            width="864"
+            height="787"
+        >
+    </main>
+
+    <script src="triangulotextural.js"></script>
+</body>
+</html>
